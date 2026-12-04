@@ -17,7 +17,7 @@ RULE = "#D9D3C7"
 RED = "#C94B3C"
 BLUE = "#3D68A5"
 TEAL = "#277F78"
-GOLD = "#B87D2D"
+GOLD = "#A96A20"
 VIOLET = "#77569A"
 GREEN = "#4D7B53"
 
@@ -104,7 +104,7 @@ def draw_story(draw, story, index, x, y, width, height):
     draw.text(
         (x + 13, y + 8),
         f"{index:02d}  {region}",
-        font=load_font("bold", 10),
+        font=load_font("bold", 11),
         fill=INK,
     )
     source_font = load_font("bold", 9)
