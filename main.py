@@ -14,7 +14,7 @@ def main():
     if not output_dir.exists():
         output_dir.mkdir(parents=True, exist_ok=True)
     out_path = output_dir / "entry.png"
-    # Keep command-line output in sync with the shared source renderer.
+    # Render through the shared source renderer with PNG compression enabled.
     render().save(out_path, format="PNG", optimize=True)
     os.chmod(out_path, 0o644)
 
