@@ -40,6 +40,9 @@ python render_image.py
 It uses Arial when available, with DejaVu Sans and Liberation Sans fallbacks.
 The contest runner only needs `main.py` and `entry.png`.
 
+The `.makefun/owner.json` file declares the public wallet that owns this
+entry.
+
 ## Editorial notes
 
 - **01 Sarov:** The BBC account says five people died in an explosion at a
