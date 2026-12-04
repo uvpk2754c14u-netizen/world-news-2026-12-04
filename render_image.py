@@ -50,10 +50,20 @@ STORIES = (
 )
 
 
+FONT_CACHE: dict[tuple[str, int], ImageFont.FreeTypeFont] = {}
+
+
 def load_font(kind, size):
+    cache_key = (kind, size)
+    if cache_key in FONT_CACHE:
+        return FONT_CACHE[cache_key]
+
     for path in FONT_PATHS[kind]:
         if Path(path).is_file():
-            return ImageFont.truetype(path, size)
+            font = ImageFont.truetype(path, size)
+            FONT_CACHE[cache_key] = font
+            return font
+
     raise RuntimeError(
         "No supported font found. Install Arial, DejaVu Sans, or Liberation Sans."
     )
