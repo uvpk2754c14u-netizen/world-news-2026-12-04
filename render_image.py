@@ -95,7 +95,7 @@ def draw_story(draw, story, index, x, y, width, height):
         (x + 13, y + 8),
         f"{index:02d}  {region}",
         font=load_font("bold", 10),
-        fill=accent,
+        fill=INK,
     )
     source_font = load_font("bold", 9)
     source_box = draw.textbbox((0, 0), source, font=source_font)
